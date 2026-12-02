@@ -1,0 +1,27 @@
+# Generic template. Keep shared coordinates in your separate STL exports.
+# Paths are relative to this YAML. Distances below are EXAMPLES in your input units.
+schema_version: 1
+coordinate_units: model units
+inputs:
+  - path: raw/*.stl
+output_directory: processed
+cache_directory: .cache/local_repairs
+repair:
+  backend: meshfix
+  preserve_cavities: true
+  exterior_only: false
+  fill_holes_max_edges: 20
+  max_residual_boundary_diagonal: 0.25
+  clean_max_iterations: 5
+  clean_inner_loops: 3
+  micro_fragment_max_volume: 0
+  # Zero rejects contacts needing an opening. Set a physical tolerance explicitly
+  # in your input units if such a local correction is appropriate.
+  contact_opening_radius: 0
+validation:
+  bounds_tolerance: 0.00001
+  max_nearest_vertex_distance: 0.25
+  max_sampled_surface_distance: 0.25
+  # null skips native import; auto REQUIRES a detected Bambu installation.
+  bambu_cli: null
+  bambu_timeout_seconds: 60

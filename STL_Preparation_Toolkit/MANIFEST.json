@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "toolkit_version": "1.3.0",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 9970,
+      "sha256": "3babeb4d2e35c5de2de17002a48941a658bd93db88f2498a5280faf2405ab6b4"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 552,
+      "sha256": "883cad998f15d2834a92d192e4586d595de4150cb2421c65fdfaa764209bd9fa"
+    },
+    {
+      "path": "VERIFICATION.txt",
+      "bytes": 1376,
+      "sha256": "17fee5763294eeef236d67e0853a8f3555c2f85f3e14347b8579d9d98d2150b0"
+    },
+    {
+      "path": "examples/make_demo.py",
+      "bytes": 1803,
+      "sha256": "d660523e9ee5dcb9a6388ce2c84ab23900abe7b84f287c2d3187e68cb83e7bdb"
+    },
+    {
+      "path": "mesh_pipeline.py",
+      "bytes": 58298,
+      "sha256": "fc14597f31b0b63db0ab7b0dd950ce2b274c70c0e60703db1b325b5cec22e900"
+    },
+    {
+      "path": "mesh_pipeline.yaml",
+      "bytes": 934,
+      "sha256": "e6fa1237aaa5d7555e7b2a727720800cbd30f0e16dd4a30f9b7336bad7cb5128"
+    },
+    {
+      "path": "requirements-mesh.txt",
+      "bytes": 305,
+      "sha256": "5e961ff08d1652e77d071881ae78908fee9796c44f2b6d24dcf6adba854d78d0"
+    },
+    {
+      "path": "setup_pipeline.py",
+      "bytes": 2080,
+      "sha256": "0860fe1c40523385831b6c48489ea6abce5476956c6ac6fee93a5982361731db"
+    },
+    {
+      "path": "tests/test_mesh_pipeline.py",
+      "bytes": 23035,
+      "sha256": "b6d7a2185dd8d916be1b22f023ef81baa677e1fa05110fbd73c26d854d39d79e"
+    },
+    {
+      "path": "tests/test_portability.py",
+      "bytes": 9373,
+      "sha256": "e8118a34a80012373d607cb2b040ef8ad3f2d85c3bc985ae55f52b096f019f95"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/CAVITY_PATCH.md",
+      "bytes": 1629,
+      "sha256": "5896007253395d56b3d386ea6d09f8c998a4a7b9778e1ab6ea96b4f7ae75d639"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/CMakeLists.txt",
+      "bytes": 1341,
+      "sha256": "64a38999ffa16033e3aec9388bcef8037e471dd29c8355c2dbcf6c1e3c5da4be"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/LICENSE",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/README.rst",
+      "bytes": 5674,
+      "sha256": "2f55152d6e2639d0b8af5115a7e9e0cfb64bda84d02896f05886198454d11fd5"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/pyproject.toml",
+      "bytes": 2637,
+      "sha256": "fefc1becd74135c4a9eaeca11aaf0183c1dfbb81cdf46815322d783b61d0b019"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/_meshfix.cpp",
+      "bytes": 21931,
+      "sha256": "53065ef12dcaef4cc71d164cddb58fce21f490d3d506644299ac22e10abdc0c3"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/array_support.h",
+      "bytes": 2009,
+      "sha256": "ec9fdf16c48da55d0a5bfe94447952e802ecd566d18da92d9562a19d405bb495"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/basics.h",
+      "bytes": 5260,
+      "sha256": "61b772cb333e6ed46414369041119e6823619b83cdef4015a9b5fc40d31a64e4"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/checkAndRepair.cpp",
+      "bytes": 31807,
+      "sha256": "0839fcd7e591b5b25b16682ef3f709922227acac29234e858ce97eec10e0c6b7"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/coordinates.cpp",
+      "bytes": 8089,
+      "sha256": "bfa860a63c54de53524cb95bf293a07e272d43fc6e39eacf101ffc12d4d76663"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/coordinates.h",
+      "bytes": 7836,
+      "sha256": "a627f79fb72112fc72ffb134b7174d7d31968a7df2ef742ca34a621c802f7a18"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/detectIntersections.cpp",
+      "bytes": 12101,
+      "sha256": "83a0652e3260a9ffb8c20868c7f66289482a9fc353e3bca336a38c8eca758733"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/detectIntersections.h",
+      "bytes": 2784,
+      "sha256": "1f766fb2e8d7c4675ac2e4370be840480b5108087f65ae9d6356a5edbbb9a307"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/edge.cpp",
+      "bytes": 11609,
+      "sha256": "1e81f32208f7c43fa41ddad8d559747c0eca9f7c78a7b5d916a3ef48f1b372c7"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/edge.h",
+      "bytes": 11976,
+      "sha256": "beebdc60a85bdf919dc598cb10aa3494bc1ef65f704ef99c9bbc50ee134dfd81"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/graph.cpp",
+      "bytes": 5616,
+      "sha256": "47136a9ccee581c57f4a27ecefa349e854345124257343cfd49ab064933ca264"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/graph.h",
+      "bytes": 4979,
+      "sha256": "c7cf023170447e30a3f6428c90fd7949eeafb448e0c400e1d723f233f4054424"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/heap.cpp",
+      "bytes": 3817,
+      "sha256": "10c2daa72a4462ba9c02c9a481cd5f5bf47c35918b7ac7c65518b86ce512af0b"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/heap.h",
+      "bytes": 4435,
+      "sha256": "d262a454950e0bc66ae197dc3d26266de8fc04f215bb3c2d2c3737e70fa90624"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/holeFilling.cpp",
+      "bytes": 22394,
+      "sha256": "368a4e0ce917b8419b894e97941ed629dbd94a87edc1fda3af5c066fa8371b54"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/io.cpp",
+      "bytes": 49109,
+      "sha256": "04f310e8fe19b8433c92541ce06de96ac23b5f2b0f43b2fa86ab50a29f309da1"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/jqsort.cpp",
+      "bytes": 3332,
+      "sha256": "04a4afe99096b163bd0590aa5d0209c27171265c00dfcb77a531f8c60e6cc42d"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/jqsort.h",
+      "bytes": 3184,
+      "sha256": "2b2fe0c5f4b73a6e0652fd131d4257bbb1286be4c43708f8735dfd08d17196d9"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/list.cpp",
+      "bytes": 7359,
+      "sha256": "bf70ad73be4546d7d94601d20a2bf9710fa86241a32442df1ce8e7f8743405e2"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/list.h",
+      "bytes": 8146,
+      "sha256": "7f84c48b6fb52b242f69cee95c1eb63778a795af697e6aa6871b2a90df84d6c4"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/marchIntersections.cpp",
+      "bytes": 45270,
+      "sha256": "53d709fd919ac254e2c38306d4da7f187172d8a3da2e0cb33a85d37ec2630b27"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/marchIntersections.h",
+      "bytes": 5300,
+      "sha256": "216b646185ebadb1dbd26da136c7a0c1c0b08b3a49ad204b9cc0ad7776b9bb8a"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/matrix.cpp",
+      "bytes": 22419,
+      "sha256": "d36c2441b111401c9d9c3088dad769d0de5966fbf86a72ac0a3295b1b9372e21"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/matrix.h",
+      "bytes": 12447,
+      "sha256": "33ab44dc2f3a0868a54d19347f516d62335e93adac6f4c63f4d798ea1f55beb3"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/orientation.c",
+      "bytes": 24538,
+      "sha256": "ca736e90378399528eda0e129398c1fd6f96905bc7f2478e247a080abf76e2cd"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/point.cpp",
+      "bytes": 23602,
+      "sha256": "6459869fcc749d850ca756ee6edd634a37bf6a2c78636d4757e94a4a60611af2"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/point.h",
+      "bytes": 13970,
+      "sha256": "8b0a8848a94070393db367b60411f09887f830e147bb622c5fcf57bc87dfe96e"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/pymeshfix_cavity/__init__.py",
+      "bytes": 124,
+      "sha256": "291306c7f6e711dc18cb55c40718a9f177156038628db7cf2b3637ed76898152"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/subdivision.cpp",
+      "bytes": 5542,
+      "sha256": "8d8f97a4ea27d4dd1e71f177edc697d41d697e6be3862decbf126818f3ab3510"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/tin.cpp",
+      "bytes": 61119,
+      "sha256": "3d3a6c1cc9c2db29fa82ab94e5bfaf990760ad806467d315943c88dcc4858ee1"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/tin.h",
+      "bytes": 35503,
+      "sha256": "66123602fc57bff11b4ad04d1867e7f20b9ff7c4535ec1731d10c8b872df47c6"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/tmesh.cpp",
+      "bytes": 6708,
+      "sha256": "e5c38a2ef4931a80138fe2e78d90a2b21712d796a640b91564e769b1964f075d"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/tmesh.h",
+      "bytes": 2411,
+      "sha256": "3f85e6ec3e9ece0fa101fa1d2e0ab7643d7e8d2c29378ce3230659b72d6ade0e"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/tmesh_kernel.h",
+      "bytes": 2406,
+      "sha256": "cedbfd4ab3a35c802131380e82e8904a69603872e36ce0330c5ef656c00920c9"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/triangle.cpp",
+      "bytes": 13771,
+      "sha256": "f6ff695f8bb99a1640a943a75f7dff2be4c27ad7678bec56c8f91888ce799001"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/triangle.h",
+      "bytes": 10517,
+      "sha256": "39919f5fa757865b34b806fe2dbd9c0b80a7473a20ea8b475c68221781e7dc13"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/vertex.cpp",
+      "bytes": 15459,
+      "sha256": "64e665711bf4db425829ef3080268536cc74625a8fa7ccca112b2d91776e4920"
+    },
+    {
+      "path": "vendor/pymeshfix-cavity/src/vertex.h",
+      "bytes": 10433,
+      "sha256": "283a2399e91428a85ee451428207941f614175e6c2658f5f82d71e872af46193"
+    },
+    {
+      "path": "verify_install.py",
+      "bytes": 1286,
+      "sha256": "945732ec8dc2e938a1a18135eea5056d0ea05d687c63c2be1175e7a7b3481332"
+    }
+  ]
+}

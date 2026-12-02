@@ -1,0 +1,11 @@
+# Runtime pins for Python 3.12–3.14; tested on macOS arm64 with Python 3.14.
+numpy==2.5.4
+scipy==1.18.1
+trimesh==5.2.0
+pymeshfix==0.18.1
+rtree==1.4.1
+PyYAML==6.0.3
+manifold3d==3.5.5
+networkx==3.7
+# Local source variant used only by preserve_cavities mode (run from repo root).
+./vendor/pymeshfix-cavity

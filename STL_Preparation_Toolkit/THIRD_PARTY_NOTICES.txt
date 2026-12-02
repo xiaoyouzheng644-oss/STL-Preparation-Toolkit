@@ -1,0 +1,10 @@
+The bundled cavity-preserving backend derives from PyMeshFix 0.18.1.
+Upstream project: https://github.com/pyvista/pymeshfix
+Source release: https://pypi.org/project/pymeshfix/0.18.1/
+
+Its upstream LICENSE and source copyright notices are retained under
+vendor/pymeshfix-cavity/. Local changes are documented in CAVITY_PATCH.md;
+the corresponding modified C++ and Python source is included in this bundle.
+
+Other Python dependencies are downloaded during installation. Their package
+licenses and metadata are supplied by their respective distributions.

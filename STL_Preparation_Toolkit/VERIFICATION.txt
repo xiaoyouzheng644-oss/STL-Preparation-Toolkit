@@ -1,0 +1,25 @@
+STL Preparation Toolkit 1.3.0 — verification record
+Date: 2026-12-02
+
+Verified on macOS arm64 with Python 3.14.5.
+
+- Extracted the source bundle outside the development project, into a fresh
+  directory containing spaces and Unicode characters.
+- Invoked the installer from a different working directory.
+- Created a new virtual environment, installed pinned dependencies and compiled
+  the bundled cavity backend from source.
+- Passed all 42 synthetic regression tests.
+- Passed end-to-end repair and validation for an open box, hollow box and annulus.
+- Passed native Bambu Studio import checks for all three synthetic examples.
+- Verified that importer side-effect files remained in temporary working folders.
+
+The distribution uses an explicit source-file allowlist. Its manifest records
+SHA-256 checksums. Project data, model files, job configurations, run history,
+logs, caches, compiled extensions and virtual environments are excluded.
+Archive filenames and text are screened for personal paths and prior project
+identifiers. Only generic verification information is included here.
+
+Windows/Linux instructions are provided but have not been executed for this
+release. A fresh installation and verification run are required on a new system.
+Successful mesh validation is not a substitute for inspecting critical geometry
+and sliced layers at the intended print size.
